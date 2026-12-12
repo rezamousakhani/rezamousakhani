@@ -1,18 +1,83 @@
-# 💫 About Me:
-👯 I’m looking to collaborate on any projects<br>🤝 I’m looking for help with good people<br>
+# Reza Mousakhani
 
+### Software Developer | AI & Intelligent Systems | Backend Engineering
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/Rezamousakhani) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Rezamousakhani) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Reza_mousakhani80) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Rezamousakhani) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@Rezamousakhani) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Rezamousakhani) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@Rezamousakhani) [![Codepen](https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/Rezamousakhani) 
+I build software, intelligent systems, and practical tools that solve real-world problems.
 
-# 💻 Tech Stack:
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Rezamousakhani&theme=ayu-mirage&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Rezamousakhani&theme=ayu-mirage&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Rezamousakhani&theme=ayu-mirage&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I'm a software developer focused on backend engineering, AI-powered applications, and automation. I enjoy turning complex ideas into reliable, well-structured software.
+
+### About Me
+
+- 💻 Software developer with a background in PHP, WordPress, and backend development.
+- 🤖 Exploring AI engineering, LLM integrations, and intelligent automation.
+- 🐍 Building applications with Python, FastAPI, and modern development tools.
+- 🏗️ Interested in software architecture, clean code, and scalable systems.
+- 🚀 Always building, experimenting, and improving.
+
+### What I Build
+
+- AI-powered applications and intelligent tools
+- Backend systems and REST APIs
+- Data analysis and automation platforms
+- WordPress and WooCommerce solutions
+- LLM-powered workflows and integrations
+
+### Featured Projects
+
+**DataPilot — AI-Powered Data Analyst**
+
+An intelligent data analysis application that helps users explore datasets and ask questions in natural language.
+
+- Python, FastAPI, Streamlit, DuckDB
+- Deterministic data analysis with an AI-powered interpretation layer
+
+[Repository →](https://github.com/rezamousakhani/DataPilot)
+
+**ResearchIQ — AI-Powered Web Research**
+
+An AI-powered research platform that searches the web, analyzes sources, and generates structured research reports.
+
+- Python, FastAPI, Streamlit
+- LLM integration and web research
+
+[Live Demo →](https://researchiq-demo.onrender.com/) · [Repository →](https://github.com/rezamousakhani/ResearchIQ)
+
+### Tech Stack
+
+**Languages & Backend**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+
+**Frameworks & Platforms**
+
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+**Databases & Tools**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+### GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rezamousakhani&show_icons=true&theme=transparent&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rezamousakhani&layout=compact&theme=transparent&hide_border=true)
+
+### Let's Connect
+
+I'm always interested in meaningful projects, technical discussions, and opportunities to build useful software.
+
+- 💼 [LinkedIn](https://linkedin.com/in/Rezamousakhani)
+- 🐙 [GitHub](https://github.com/Rezamousakhani)
+- 🌐 [CodePen](https://codepen.io/Rezamousakhani)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Rezamousakhani&icon=4&color=2)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+*Building software. Exploring intelligence. Creating useful things.*
