@@ -44,5 +44,5 @@ I'm a software developer focused on backend engineering, AI powered applications
 
 ## Connect
 
-[![Website](https://img.shields.io/badge/Website-4F46E5?logo=googlechrome&logoColor=white&style=for-the-badge)](https://example.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/your-name) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:you@example.com)
+[![Website](https://img.shields.io/badge/Website-4F46E5?logo=googlechrome&logoColor=white&style=for-the-badge)](https://rezamousakhani.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/reza-mousakhani) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:rezamousakhani888@gmail.com)
 
