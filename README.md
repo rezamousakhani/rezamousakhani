@@ -1,3 +1,9 @@
+<p>
+  <a href="https://rezamousakhani.com">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=rezamousakhani&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F162280947%3Fu%3Dfbf28e55e0c8332ae446997e9de600b7b7fc9064%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=rezamousakhani&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F162280947%3Fu%3Dfbf28e55e0c8332ae446997e9de600b7b7fc9064%26v%3D4&amp;mode=light" alt="rezamousakhani — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
+</p>
+
 # Hi, I'm Reza Mousakhani 👋
 
 ### Software Developer | AI & Intelligent Systems | Backend Engineering
@@ -27,16 +33,23 @@ I'm a software developer focused on backend engineering, AI powered applications
 
 ## Featured projects
 
-- ****DataPilot — AI powered Data Analyst****
-- **An intelligent data analysis application that helps users explore datasets and ask questions in natural language.**
-- **Python, FastAPI, Streamlit, DuckDB**
-- **Deterministic data analysis with an AI powered interpretation layer**
-- **[Repository →](https://github.com/rezamousakhani/DataPilot)**
-- ****ResearchIQ — AI powered Web Research****
-- **An AI powered research platform that searches the web, analyzes sources, and generates structured research reports.**
-- **Python, FastAPI, Streamlit**
-- **LLM integration and web research**
-- **[Live Demo →](https://researchiq-demo.onrender.com/) · [Repository →](https://github.com/rezamousakhani/ResearchIQ)**
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=rezamousakhani&amp;skin=blueprint-cad&amp;n=1&amp;c=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=rezamousakhani&amp;skin=blueprint-cad&amp;n=1&amp;c=2&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
+
+<p>
+  <a href="https://github.com/rezamousakhani/DataPilot"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=rezamousakhani&amp;skin=blueprint-cad&amp;i=0&amp;r=DataPilot&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=rezamousakhani&amp;skin=blueprint-cad&amp;i=0&amp;r=DataPilot&amp;mode=light" alt="DataPilot" width="49%"></picture></a>&nbsp;<a href="https://github.com/rezamousakhani/ResearchIQ"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=rezamousakhani&amp;skin=blueprint-cad&amp;i=1&amp;r=ResearchIQ&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=rezamousakhani&amp;skin=blueprint-cad&amp;i=1&amp;r=ResearchIQ&amp;mode=light" alt="ResearchIQ" width="49%"></picture></a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=rezamousakhani&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=rezamousakhani&mode=dark&v=2026-11-11" width="100%" alt="Reza's repositories as a metro map, one line per language" />
+</picture>
+<h3 align="center">Contribution Graph</h3>
+
+<p align="center">
+  <img src="./acrade-contributions.svg" alt="Acrade Contribution Graph" width="100%" />
+</p>
 
 ### GitHub Statistics
 
@@ -45,12 +58,5 @@ I'm a software developer focused on backend engineering, AI powered applications
 ## Connect
 
 [![Website](https://img.shields.io/badge/Website-4F46E5?logo=googlechrome&logoColor=white&style=for-the-badge)](https://rezamousakhani.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/reza-mousakhani) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:rezamousakhani888@gmail.com)
-
-
-<h3 align="center">Contribution Graph</h3>
-
-<p align="center">
-  <img src="./acrade-contributions.svg" alt="Acrade Contribution Graph" width="100%" />
-</p>
 
 
