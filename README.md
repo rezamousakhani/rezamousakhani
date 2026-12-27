@@ -46,3 +46,11 @@ I'm a software developer focused on backend engineering, AI powered applications
 
 [![Website](https://img.shields.io/badge/Website-4F46E5?logo=googlechrome&logoColor=white&style=for-the-badge)](https://rezamousakhani.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/reza-mousakhani) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge)](mailto:rezamousakhani888@gmail.com)
 
+
+<h3 align="center">Contribution Graph</h3>
+
+<p align="center">
+  <img src="./acrade-contributions.svg" alt="Acrade Contribution Graph" width="100%" />
+</p>
+
+
